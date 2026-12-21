@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Levantamentos e arquivos — Edifica</title>
+    <link href="style.css" rel="stylesheet" />
+    <link href="src/integration.css" rel="stylesheet" />
+</head>
+
+<body data-role="guest" data-page="levantamentos">
+    <aside class="side">
+        <div class="logo"><span class="brand-mark" aria-hidden="true">e.</span>
+            <div>Edifica<small>ENGENHARIA &amp; ARQUITETURA</small></div>
+        </div>
+        <div class="nav-label">ESPAÇO DE TRABALHO</div><a class="" href="index.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <path d="m3 10 9-7 9 7v10H3Z"></path>
+                <path d="M9 20v-7h6v7"></path>
+            </svg><span>Visão geral</span></a><a class="" href="materiais.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <path d="m12 3 9 5v9l-9 5-9-5V8Z"></path>
+                <path d="m3 8 9 5 9-5M12 13v9M7 5l9 5"></path>
+            </svg><span>Materiais</span></a><a class="" href="diario.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <rect height="18" rx="2" width="14" x="5" y="4"></rect>
+                <path d="M9 2h6v4H9zM8 11h8M8 16h5"></path>
+            </svg><span>Inspeções e diário</span></a><a class="" href="calculos.html"><svg aria-hidden="true"
+                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <rect height="20" rx="2" width="14" x="5" y="2"></rect>
+                <path d="M8 6h8M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2"></path>
+            </svg><span>Cálculos</span></a><a aria-current="page" class="on" href="levantamentos.html"><svg
+                aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="1.6" viewbox="0 0 24 24">
+                <path d="M3 7V4h7l3 3h8v13H3Z"></path>
+            </svg><span>Levantamentos</span></a><a class="" href="ia.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"></path>
+            </svg><span>Assistente IA</span></a><a aria-label="Gerenciar equipe"
+            class="admin-only" data-team="" href="#"><span class="team-icon">＋</span><span>Equipe</span></a>
+        <div class="side-footer"><span class="status-dot"></span> Seu projeto, conectado.<small>Edifica · Gestão de obras</small></div>
+    </aside>
+    <div class="wrap">
+        <header class="top"><select aria-label="Obra" id="obra"><option>Carregando obras…</option></select><div id="account" class="toolbar"></div></header>
+        <main>
+            <div class="page-heading">
+                <div class="eyebrow">WORKSPACE / GESTÃO DA OBRA</div>
+                <h1>Levantamentos e arquivos</h1>
+                <p>Cada documento no lugar certo.</p>
+            </div>
+            <div id="app-content" aria-live="polite"><div class="card" role="status">Carregando Edifica…</div></div>
+            <noscript>Ative o JavaScript para acessar o Edifica.</noscript>
+        </main>
+    </div>
+    <nav class="bottom"><a class="" href="index.html"><svg aria-hidden="true" fill="none" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24">
+                <path d="m3 10 9-7 9 7v10H3Z"></path>
+                <path d="M9 20v-7h6v7"></path>
+            </svg><span>Visão geral</span></a><a class="" href="materiais.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <path d="m12 3 9 5v9l-9 5-9-5V8Z"></path>
+                <path d="m3 8 9 5 9-5M12 13v9M7 5l9 5"></path>
+            </svg><span>Materiais</span></a><a class="" href="diario.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <rect height="18" rx="2" width="14" x="5" y="4"></rect>
+                <path d="M9 2h6v4H9zM8 11h8M8 16h5"></path>
+            </svg><span>Diário</span></a><a class="" href="calculos.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <rect height="20" rx="2" width="14" x="5" y="2"></rect>
+                <path d="M8 6h8M8 11h2m4 0h2m-8 4h2m4 0h2m-8 4h2m4 0h2"></path>
+            </svg><span>Cálculos</span></a><a aria-current="page" class="on" href="levantamentos.html"><svg
+                aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="1.6" viewbox="0 0 24 24">
+                <path d="M3 7V4h7l3 3h8v13H3Z"></path>
+            </svg><span>Levantamentos</span></a><a class="" href="ia.html"><svg aria-hidden="true" fill="none"
+                stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                viewbox="0 0 24 24">
+                <path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"></path>
+            </svg><span>Assistente IA</span></a><a aria-label="Gerenciar equipe"
+            class="admin-only" data-team="" href="#"><span class="team-icon">＋</span><span>Equipe</span></a></nav>
+    <div id="lb"></div>
+    <script src="./scripts/abrir-local.js"></script>
+</body>
+
+</html>

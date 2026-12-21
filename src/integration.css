@@ -1,0 +1,237 @@
+/* Integração: mantém o sistema visual existente. */
+[hidden] {
+    display: none !important;
+}
+
+body[data-role=guest] .admin-only,
+body[data-role=guest] .edit {
+    display: none;
+}
+
+button:disabled {
+    opacity: .55;
+    cursor: wait;
+}
+
+.btn {
+    font: inherit;
+    font-weight: 600;
+}
+
+.account-name {
+    font-size: .85rem;
+    max-width: 200px;
+    overflow-wrap: anywhere;
+}
+
+.role-badge {
+    border-radius: 20px;
+    background: #eef3f7;
+    padding: 5px 10px;
+    font-size: .75rem;
+}
+
+#account {
+    margin: 0;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+#account .btn {
+    padding: 7px 12px;
+    min-height: 36px;
+    font-size: .8rem;
+}
+
+.access-note,
+.empty-state {
+    color: #667386;
+    font-size: .88rem;
+}
+
+.auth-card {
+    max-width: 620px;
+    margin: 50px auto;
+}
+
+.auth-card .form {
+    grid-template-columns: 1fr;
+}
+
+.field-error,
+.page-error {
+    color: #b12f35;
+}
+
+.field-error {
+    padding: 10px 0;
+}
+
+.pre-wrap {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.form textarea {
+    width: 100%;
+}
+
+.form label,
+.grid > *,
+.dialog-heading h2 {
+    min-width: 0;
+}
+
+.card,
+.obra,
+.app-dialog,
+.folder-select,
+.toast {
+    overflow-wrap: anywhere;
+}
+
+.folder .btn {
+    max-width: 100%;
+    padding-inline: 10px;
+}
+
+.app-dialog {
+    width: min(880px, calc(100% - 32px));
+    max-height: 90vh;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px;
+    color: #27364b;
+}
+
+.app-dialog::backdrop {
+    background: #13243c99;
+}
+
+.dialog-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.row-actions {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.member-info {
+    display: block;
+    min-width: 180px;
+    white-space: normal;
+}
+
+.row-actions .btn {
+    padding: 8px 12px;
+    min-height: 36px;
+    font-size: .8rem;
+}
+
+.file-preview {
+    display: block;
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    margin: auto;
+}
+
+.folder {
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+.folder.selected {
+    outline: 2px solid var(--acc);
+}
+
+.chat-input {
+    display: flex;
+    align-items: start;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.chat-input textarea {
+    flex: 1;
+    min-width: 200px;
+}
+
+.chat-input .field-error {
+    flex-basis: 100%;
+}
+
+.chat-history {
+    max-height: 65vh;
+    overflow-y: auto;
+}
+
+.src a {
+    text-decoration: underline;
+    margin-right: 5px;
+}
+
+.sketch svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.photos .ph {
+    overflow: hidden;
+}
+
+@media(max-width:650px) {
+    .top {
+        align-items: flex-start;
+    }
+
+    #account {
+        justify-content: flex-start;
+    }
+
+    .account-name {
+        max-width: 150px;
+    }
+
+    .app-dialog {
+        padding: 16px;
+    }
+}
+
+.folder-select {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 8px;
+    background: none;
+    border: 0;
+    color: inherit;
+    text-align: left;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.folder-select:hover {
+    color: var(--acc);
+}
+
+.folder-select:focus-visible {
+    outline: 2px solid var(--acc);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+/* Fundo opaco evita artefatos de composição na navegação fixa em telas pequenas. */
+@media (max-width: 800px) {
+  nav.bottom { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
